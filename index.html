@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>13_Boutique</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 style="text-align: center;">13 Boutique</h1>
+    <p style="text-align: center;">Streetwear for the bold. Trap vibes only.</p>
+  </header>
+
+  <main>
+    <section class="slider rtl-text">
+      <h2 class="section-title">ایتم های جدید 🥷🏽</h2>
+      <div class="slider-container">
+        <div class="slide">product 1</div>
+        <div class="slide">product 2</div>
+        <div class="slide">product 3</div>
+        <div class="slide">product 4</div>
+        <div class="slide">product 5</div>
+        <div class="slide">product 6</div>
+      </div>
+    </section>
+
+    <!-- entekhab fasl -->
+    <section class="season-selector rtl-text">
+      <h2 class="section-title">انتخاب فصل ⬇</h2>
+      <div class="season-buttons">
+        <button onclick="showSeason('spring')">⚡ بهار</button>
+        <button onclick="showSeason('summer')">☀ تابستان</button>
+        <button onclick="showSeason('autumn')">🍂 پاییز</button>
+        <button onclick="showSeason('winter')">❄️ زمستان</button>
+      </div>
+    </section>
+
+    <!-- frame fas ha -->
+    <section id="spring" class="seasonal-frame hidden rtl-text">
+      <h2 class="season-title">فصل بهار:</h2>
+      <div class="product"><h3>محصول 1</h3><p>Coming soon...</p></div>
+      <div class="product"><h3>محصول 2</h3><p>Coming soon...</p></div>
+    </section>
+
+    <section id="summer" class="seasonal-frame hidden rtl-text">
+      <h2 class="season-title">فصل تابستان:</h2>
+      <div class="product"><h3>محصول 3</h3><p>Coming soon...</p></div>
+      <div class="product"><h3>محصول 4</h3><p>Coming soon...</p></div>
+    </section>
+
+    <section id="autumn" class="seasonal-frame hidden rtl-text">
+      <h2 class="season-title">فصل پاییز:</h2>
+      <div class="product"><h3>محصول 5</h3><p>Coming soon...</p></div>
+      <div class="product"><h3>محصول 6</h3><p>Coming soon...</p></div>
+    </section>
+
+    <section id="winter" class="seasonal-frame hidden rtl-text">
+      <h2 class="season-title">فصل زمستان:</h2>
+      <div class="product"><h3>محصول 7</h3><p>Coming soon...</p></div>
+      <div class="product"><h3>محصول 8</h3><p>Coming soon...</p></div>
+    </section>
+
+    <!-- contact -->
+    <section class="contacts rtl-text">
+      <div class="contact">
+        <h3>📍 آدرس: <span style="font-weight: normal;">Mega-Mall</span></h3>
+        <h3>📞 تلفن: 
+          <a href="tel:+09037706074" style="font-weight: normal; direction: rtl;">۰۹۰۳۷۷۰۶۰۷۴</a></h3>
+        <h3>📱 تلگرام: 
+          <a href="https://t.me/boutique13_official" target="_blank">@13_Boutique</a>
+        </h3>
+        <h3>📸 اینستاگرام: 
+          <a href="https://instagram.com/13.boutiqueee?igshid=YTQwZjQ0NmI0OA==" target="_blank">@13_boutique</a>
+        </h3>
+        <h3>➖ صفحه دوم:
+          <a href="https://instagram.com/13.boutiqueee?igshid=YTQwZjQ0NmI0OA==" target="_blank">@13_boutique</a>
+        </h3>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // show fasl montakhab
+    function showSeason(seasonId) {
+      const seasons = ['spring', 'summer', 'autumn', 'winter'];
+      seasons.forEach(id => {
+        document.getElementById(id).classList.add('hidden');
+      });
+      document.getElementById(seasonId).classList.remove('hidden');
+    }
+
+    // auto slider
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    setInterval(() => {
+      slides.forEach((slide, index) => {
+        slide.style.display = index === currentSlide ? 'block' : 'none';
+      });
+      currentSlide = (currentSlide + 1) % slides.length;
+    }, 3000);
+  </script>
+</body>
+</html>

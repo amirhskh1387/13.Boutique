@@ -1,0 +1,129 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #121111f7;
+  color: #f2f2f2;
+}
+
+.rtl-text {
+  direction: rtl;
+  text-align: right;
+}
+
+header {
+  background: linear-gradient(to right, #af282e, #a13737);
+  border-radius: 3vh;
+  padding: 1.2rem;
+}
+
+header h1,
+header p {
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  text-align: center;
+  margin: 1rem 0;
+  color: #ffdede;
+}
+
+.slider {
+  margin: 2rem;
+  padding: 1rem;
+  background: linear-gradient(to right, #7c3b3e, #a13737);
+  border-radius: 5vh;
+  text-align: center;
+}
+
+.slider-container {
+  display: flex;
+  overflow: hidden;
+  gap: 1rem;
+  padding: 1rem;
+  justify-content: center;
+}
+
+.slide {
+  flex: 0 0 100%;
+  display: none;
+  background: #1a1a1a;
+  padding: 1rem;
+  border-radius: 2vh;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+  text-align: center;
+}
+
+.season-selector {
+  margin: 2rem;
+  text-align: center;
+}
+
+.season-buttons button {
+  margin: 0.5rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 3vh;
+  background: linear-gradient(to right, #7c3b3e, #a13737);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.season-buttons button:hover {
+  transform: scale(1.05);
+}
+
+.seasonal-frame {
+  background: linear-gradient(to right, #5a2a2d, #a13737);
+  border-radius: 4vh;
+  padding: 3rem;
+  margin: 3rem auto;
+  max-width: 800px;
+  box-sizing: border-box;
+}
+
+.season-title {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #ffdede;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.product {
+  margin: 2rem 0;
+  padding: 1rem;
+  background: #1a1a1a;
+  border-radius: 2vh;
+  box-shadow: 0 0 8px rgba(255,255,255,0.1);
+}
+
+.contact {
+  background: linear-gradient(to right, #7f3f43, #a13737);
+  border-radius: 5vh;
+  padding: 1rem;
+  margin: 2rem;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.contact a {
+  color: #ffdede;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
