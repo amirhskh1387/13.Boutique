@@ -18,6 +18,7 @@ header {
   background: linear-gradient(to right, #af282e, #a13737);
   border-radius: 3vh;
   padding: 1.2rem;
+
 }
 
 header h1,
@@ -65,7 +66,7 @@ header p {
 
 .season-buttons button {
   margin: 0.5rem;
-  padding: 0.8rem 1.5rem;
+  padding: 1.5rem 3rem;
   border: none;
   border-radius: 3vh;
   background: linear-gradient(to right, #7c3b3e, #a13737);
@@ -126,4 +127,126 @@ header p {
 
 .hidden {
   display: none;
+}
+
+/* برای نمایش‌های موبایل و تبلت */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  header {
+    padding: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+  }
+
+  .slider {
+    margin: 1rem;
+    padding: 0.5rem;
+  }
+
+  .slider-container {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .slide {
+    flex: 0 0 100%;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .season-selector {
+    margin: 1rem;
+  }
+
+  .season-buttons button {
+    padding: 1rem 2rem;
+    font-size: 1rem;
+  }
+
+  .seasonal-frame {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 100%;
+  }
+
+  .season-title {
+    font-size: 1.4rem;
+  }
+
+  .product {
+    margin: 1rem 0;
+    padding: 1rem;
+  }
+
+  .contact {
+    font-size: 0.9rem;
+    padding: 1rem;
+  }
+
+  .contact a {
+    font-size: 1rem;
+  }
+}
+
+/* برای صفحه‌های بزرگتر از 768px */
+@media (min-width: 769px) {
+  .slider-container {
+    gap: 2rem;
+  }
+
+  .slide {
+    flex: 0 0 45%;
+  }
+
+  .season-buttons button {
+    padding: 1.5rem 3rem;
+    font-size: 1.2rem;
+  }
+
+  .seasonal-frame {
+    max-width: 800px;
+  }
+
+  .season-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* برای صفحه‌های خیلی بزرگتر از 1200px */
+@media (min-width: 1200px) {
+  .slider-container {
+    gap: 3rem;
+  }
+
+  .slide {
+    flex: 0 0 30%;
+  }
+
+  .season-buttons button {
+    padding: 2rem 4rem;
+    font-size: 1.4rem;
+  }
+
+  .seasonal-frame {
+    max-width: 1000px;
+  }
+
+  .season-title {
+    font-size: 1.8rem;
+  }
+
+  .contact {
+    font-size: 1.1rem;
+    padding: 1.5rem;
+  }
+
+  .contact a {
+    font-size: 1.1rem;
+  }
 }
